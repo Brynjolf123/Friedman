@@ -1,0 +1,19 @@
+Package: Friedman
+Title: Brynjolf's Beginner Package
+Version: 0.0.0.9000
+Authors@R: 
+    person("Brynjolf", "Johnson", , "brynjolfj@usf.edu", role = c("aut", "cre"))
+Description: This package contains all of my favorite packages and data sets 
+    I have used regularly over the past couple of years. It shares a piece of 
+    my journey with anyone who has the care to tune in. Some of the packages 
+    include ggplot2, dplyr, tidyverse, and wordcloud, with more to be added 
+    in the future. As for the data sets, I have included a few of my favorites 
+    such as mtcars, airquality, and iris.
+Depends: R (>= 3.1.2)
+Imports: ggplot2, dplyr, tidyverse, wordcloud
+License: CC0
+LazyData: TRUE
+URL: https://github.com/Brynjolf123
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
